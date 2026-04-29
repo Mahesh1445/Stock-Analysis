@@ -58,9 +58,4 @@ Below is a preview of the dashboard:
 **Daily Trends:** Activity patterns align with market closure on weekends.
 **Stability in Metrics:** Close and Open prices indicate consistent market confidence.
 
-## Connect with Me
-
-Feel free to connect with me on LinkedIn: [Shreyash Supe](https://www.linkedin.com/in/shreyashsupe/)
-
-You can also reach me via email at: [shreyashsupe11@gmail.com](mailto:shreyashsupe11@gmail.com)
 
